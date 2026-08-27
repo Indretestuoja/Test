@@ -1,0 +1,19 @@
+<products>
+	<product>
+		<sku>MET-278571</sku>
+		<ean>4905741990244</ean>
+		<price_lt>153.22</price_lt>
+		<price_after_discount_lt>153.22</price_after_discount_lt>
+		<price_lv>153.22</price_lv>
+		<price_after_discount_lv>153.22</price_after_discount_lv>
+		<price_ee>153.22</price_ee>
+		<price_after_discount_ee>153.22</price_after_discount_ee>
+		<price_fi>153.22</price_fi>
+		<price_after_discount_fi>153.22</price_after_discount_fi>
+		<stock>2</stock>
+		<collection_hours_lt>48</collection_hours_lt>
+		<collection_hours_lv>48</collection_hours_lv>
+		<collection_hours_ee>48</collection_hours_ee>
+		<collection_hours_fi>48</collection_hours_fi>
+	</product>
+</products>
